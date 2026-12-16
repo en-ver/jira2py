@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "jira2py"
-version = "0.16.1"
+version = "0.16.2"
 description = "The Python library to interact with Atlassian Jira REST API"
 readme = "README.md"
 authors = [{ name = "nEver1", email = "7fhhwpuuo@mozmail.com" }]
@@ -43,7 +43,7 @@ jira2py = ["py.typed"]
 
 [dependency-groups]
 dev = [
-    "ruff",
+    "ruff==0.13.2",
     "ty>=0.0.1a0",
     "pytest>=7.0",
     "pytest-cov>=4.0",

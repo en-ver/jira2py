@@ -312,7 +312,7 @@ def test_download_rejects_invalid_max_download_before_metadata(limit: object) ->
     api = _make_api()
 
     with pytest.raises(JiraHelperValidationError, match="max_download"):
-        AttachmentHelpers(cast(JiraAPI, api)).download("10001", max_download=limit)  # type: ignore[arg-type]
+        AttachmentHelpers(cast(JiraAPI, api)).download("10001", max_download=limit)  # ty: ignore[invalid-argument-type]
 
     api.attachments.get_attachment_metadata.assert_not_called()
 

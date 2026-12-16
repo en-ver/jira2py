@@ -182,7 +182,7 @@ def test_dimension_safety_limits_accept_portrait_landscape_and_square() -> None:
 
 
 def test_parser_refuses_paths_and_urls() -> None:
-    assert _parse_complete_image_dimensions("https://images.example/image.png") is None  # type: ignore[arg-type]
+    assert _parse_complete_image_dimensions("https://images.example/image.png") is None  # ty: ignore[invalid-argument-type]
 
 
 def test_parser_contains_dependency_exceptions(monkeypatch: pytest.MonkeyPatch) -> None:
