@@ -195,7 +195,7 @@ class TestJiraCredentials:
             api_token="token",
         )
         with pytest.raises(dataclasses.FrozenInstanceError):
-            credentials.url = "https://other.com"  # type: ignore[misc]
+            credentials.url = "https://other.com"  # ty: ignore[invalid-assignment]
 
 
 class TestJiraClientSync:

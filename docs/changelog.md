@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.16.2 - 2026-12-16
+
+### Documentation
+
+- Added an [ADF Bridge guide](adf-bridge/index.md) for direct Markdown and ADF conversion. Jira2Py still uses private conversion adapters and does not re-export `adf_bridge`.
+
+### Maintenance
+
+- Refreshed the dependency lock, including HTTPX, Pydantic, Tenacity, and development and documentation tools. Published runtime dependency ranges are unchanged.
+- Kept Ruff at 0.13.2 and updated test annotations for the new version of ty.
+
 ## v0.16.1 - 2026-09-14
 
 ### Fixed
